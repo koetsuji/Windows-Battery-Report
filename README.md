@@ -43,7 +43,7 @@ If that happens:
 - Click **More info**
 - Then click **Run anyway**
 
-The tool is safe — it just runs the built-in Windows `powercfg` command locally and formats the result.
+The tool is safe, it just runs the built-in Windows `powercfg` command locally and formats the result.
 
 ---
 
