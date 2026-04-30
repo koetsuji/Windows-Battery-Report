@@ -1,5 +1,7 @@
 # Battery Health Dashboard (Windows)
 
+![App icon](screenshots/battery-icon.png))
+
 A simple tool that turns the default Windows battery report into something actually readable.
 
 It generates a clean dashboard in your browser with the key information up front:
