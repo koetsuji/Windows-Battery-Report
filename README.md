@@ -16,7 +16,7 @@ No install, no setup. Just run it.
 
 ## Download
 
-👉 [Download the latest version](https://github.com/koetsuji/Windows-Battery-Report/releases/latest)
+👉 [Download the latest version]([https://github.com/koetsuji/Windows-Battery-Report/releases/latest](https://github.com/koetsuji/Windows-Battery-Report/releases/download/v1.0.0/BatteryReport.exe))
 
 ---
 
